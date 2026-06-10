@@ -1,0 +1,14 @@
+{
+    "Level": "Building floor level",
+    "Room_Name": "Name of room",
+    "Room_Area_m2": "Room area in square meters",
+    "Wall_Finish": "Wall finish material",
+    "Floor_Finish": "Floor finish material",
+    "Ceiling_Finish": "Ceiling finish material",
+    "Base_Finish": "Base finish material",
+    "Door_Type": "Door family/type",
+    "Furniture_Type": "Furniture family/type",
+    "Inventory_Count": "Number of objects",
+    "IFC_Class": "IFC entity class",
+    "Element_ID": "Unique IFC identifier"
+}

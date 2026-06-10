@@ -1,0 +1,10 @@
+{
+    "project_name": "BIM Spatial Intelligence Dashboard",
+    "course": "MBL 549E - Special Topics in Architectural Design Computing",
+    "crn": "22242",
+    "institution": "Istanbul Technical University",
+    "author": "Nur Gizem Agirbas Kunan",
+    "year": 2026,
+    "project_type": "Interactive BIM Analytics Dashboard",
+    "data_source": "IFC Building Information Models"
+}

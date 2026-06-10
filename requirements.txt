@@ -1,0 +1,8 @@
+ifcopenshell
+pandas
+numpy
+plotly
+matplotlib
+networkx
+jinja2
+openpyxl
